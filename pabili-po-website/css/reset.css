@@ -1,0 +1,8 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; line-height: 1.6; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; }
+ul[class] { list-style: none; }
+i, em { font-style: normal; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }

@@ -1,0 +1,19 @@
+:root {
+  --blue: #405de6;
+  --yellow: #ffbe0b;
+  --coral: #d62a4d;   /* darkened so white text passes AA */
+  --navy: #062b63;
+  --cream: #fff7e1;
+  --white: #fff;
+
+  --font-head: "Fredoka", "Trebuchet MS", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --h1: clamp(2.75rem, 1.4rem + 5vw, 5.5rem);
+  --h2: clamp(1.875rem, 1.4rem + 2vw, 3rem);
+  --text: clamp(1rem, .95rem + .25vw, 1.125rem);
+
+  --wrap: 75rem;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --radius: 1rem;
+}
